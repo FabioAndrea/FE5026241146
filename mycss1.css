@@ -1,0 +1,49 @@
+body {
+    background-color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    margin-top: 70px;
+    margin-bottom: 100px;
+    margin-right: 300px;
+    margin-left: 300px;
+}
+p {
+    text-align: justify;
+}
+
+#namareporter {
+    font-weight: bold;
+    font-size: xx-small;
+}
+
+.publis{
+    font-weight: bold;
+    font-size: xx-small;
+    text-align: center;
+}
+
+a:link{
+    text-decoration: none;
+    color: blue;
+}
+a:hover{
+    text-decoration: none;
+    color: blue;
+    font-size: large;
+    background-color: rgb(119, 121, 227);
+}
+a:visited{
+    text-decoration: none;
+    color: blue;
+}
+.judul{
+    font-weight: bold;
+    font-size: x-large;
+    text-align: center;
+}
+.agakmasuk{
+    margin-left: 20px;
+}
+.gambar{
+    box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.4);
+}
